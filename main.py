@@ -1,1 +1,1 @@
-"Expense Tracker v0.1"
+print("Expense Tracker v0.1")
